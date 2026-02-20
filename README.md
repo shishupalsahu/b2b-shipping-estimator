@@ -93,8 +93,7 @@ JSON
   "weight": 2.5
 }
 
-### You are officially done! 🏆
 
-Make sure to remove your actual `MONGO_URI` from the `.env` file before zipping up the folder to send it to the recruiter (or if you are uploading it to GitHub, make sure `.env` is in your `.gitignore` file so your database password isn't public).
 
-**Would you like any advice on how to structure your submission email to the recruiter, or are you all set to submit your masterpiece?**
+
+
